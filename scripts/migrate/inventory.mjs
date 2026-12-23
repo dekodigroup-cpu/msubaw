@@ -12,7 +12,7 @@ for (const [vp, w, h, ua] of [['desktop', 1440, 900], ['tablet', 820, 1180, 'Moz
     const p = await ctx.newPage(); const urls = new Set();
     p.on('response', async r => { urls.add(r.status() + ' ' + r.request().resourceType() + ' ' + r.url());
       if (r.request().resourceType() === 'stylesheet') try { css.set(r.url(), await r.text()); } catch {} });
-    const res = await p.goto(BASE + path, { waitUntil: 'load', timeout: 90000 });
+    let res; for (let k = 0; ; k++) try { res = await p.goto(BASE + path, { waitUntil: 'load', timeout: 90000 }); break; } catch (e) { if (k > 7) throw e; console.log('retry', name, String(e).slice(0, 90)); await new Promise(r => setTimeout(r, 15000)); }
     if (vp !== 'tablet') fs.writeFileSync(`${OUT}/${name}.${vp}.html`, await res.text());
     await p.waitForTimeout(4000);
     await p.screenshot({ path: `${OUT}/${name}.${vp}.top.jpg`, type: 'jpeg', quality: 80 });
