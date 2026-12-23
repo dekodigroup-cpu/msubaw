@@ -12,7 +12,7 @@ npm run dev
 | `app/page.tsx` | Home page |
 | `app/msu-black-alumni/` | 2024 gallery (800 photos, recap video) |
 | `app/msu-baw-2022/` | 2022 gallery (309 photos, recap video) |
-| `app/api/contact/` | Sends the Stay Connected form |
+| `components/ContactForm.tsx` | Stay Connected form |
 | `app/globals.css` | All styling, measured from the original. Motion is at the end |
 | `lib/site.ts` | Menu, links and contact address |
 | `lib/media.json` | Gallery order, sizes and crop positions |
@@ -23,13 +23,9 @@ The 2026 gallery stays at gallery.dekodi.com and is only linked.
 
 ## Contact form
 
-Set these in Vercel. Until they are set, visitors see an error with a link to email instead.
+The Stay Connected form posts to [formsubmit.co](https://formsubmit.co). Messages go to demo@dekodi.io with a copy to MStateBAW@gmail.com. Both are set in `FORM` in `lib/site.ts`.
 
-| Variable | Value |
-|---|---|
-| `RESEND_API_KEY` | API key from resend.com |
-| `CONTACT_FROM` | Sender on a domain verified in Resend, such as `MSU BAW <forms@msubaw.com>` |
-| `CONTACT_TO` | Optional. Defaults to MStateBAW@gmail.com |
+The main address must be activated once, from the email FormSubmit sends to it after the first submission. Until then visitors see an error with a link to email instead. Changing the main address means activating again.
 
 ## Differences from the original
 
