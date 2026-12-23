@@ -1,24 +1,12 @@
 import Link from "next/link";
-
+export const metadata = { title: "Page not found", robots: { index: false } };
 export default function NotFound() {
   return (
-    <section className="container-page flex min-h-[60vh] flex-col items-start justify-center py-24">
-      <p className="text-[0.74rem] font-semibold uppercase tracking-[0.22em] text-wine-glow">
-        404
-      </p>
-      <h1 className="mt-4 font-display text-4xl text-chalk md:text-5xl">
-        That page has moved on.
-      </h1>
-      <p className="mt-5 max-w-md leading-relaxed text-ash">
-        The link may be from the previous version of this site. Everything is
-        still here, just reorganised.
-      </p>
-      <Link
-        href="/"
-        className="mt-8 rounded-full bg-wine px-7 py-4 text-sm font-semibold text-white transition-colors duration-300 hover:-translate-y-0.5 hover:bg-wine-deep"
-      >
-        Back home
-      </Link>
+    <section className="lost offset">
+      <img src="/media/site/logo-white.webp" alt="Mississippi State University Black Alumni Weekend" width={1200} height={800} />
+      <h1>You&rsquo;ve found our 404 Page!</h1>
+      <p>What you are looking for has either been deleted or moved to another page.</p>
+      <Link className="btn btn-light" href="/">Return to Homepage</Link>
     </section>
   );
 }

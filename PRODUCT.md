@@ -1,5 +1,7 @@
 # PRODUCT.md
 
+> The live site is an exact rebuild of the original msubaw.com. The strategy below is background for future work, not a brief to restyle it.
+
 ## Register
 
 `brand` — this is a marketing and identity site. The design *is* the product.

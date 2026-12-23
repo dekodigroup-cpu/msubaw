@@ -3,16 +3,6 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
-  compress: true,
-
-  images: {
-    formats: ["image/avif", "image/webp"],
-    remotePatterns: [
-      { protocol: "https", hostname: "gallery.dekodi.com" },
-      { protocol: "https", hostname: "images.dekodi.com" },
-    ],
-  },
-
   async headers() {
     return [
       {
@@ -20,29 +10,16 @@ const nextConfig: NextConfig = {
         headers: [
           { key: "X-Content-Type-Options", value: "nosniff" },
           { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
-          { key: "X-DNS-Prefetch-Control", value: "on" },
-          {
-            key: "Strict-Transport-Security",
-            value: "max-age=63072000; includeSubDomains; preload",
-          },
           { key: "X-Frame-Options", value: "SAMEORIGIN" },
-          {
-            key: "Permissions-Policy",
-            value: "camera=(), microphone=(), geolocation=()",
-          },
+          { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
         ],
       },
+      { source: "/media/:path*", headers: [{ key: "Cache-Control", value: "public, max-age=2592000" }] },
     ];
   },
-
   async redirects() {
-    return [
-      // Preserve equity from the old Duda URLs.
-      { source: "/msu-black-alumni", destination: "/galleries/2024", permanent: true },
-      { source: "/msu-baw-2022", destination: "/galleries/2022", permanent: true },
-      { source: "/msu-baw-2024", destination: "/galleries/2024", permanent: true },
-      { source: "/msu-baw-2026", destination: "/galleries/2026", permanent: true },
-    ];
+    // The old Contact link led to an error page. It now lands on the form.
+    return [{ source: "/contact", destination: "/#stay-connected", permanent: false }];
   },
 };
 
