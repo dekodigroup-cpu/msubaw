@@ -46,3 +46,8 @@ const list = [...all], sizes = [];
 await Promise.all(Array.from({ length: 12 }, async () => { for (let u; (u = list.pop());) { const r = await fetch(u, { method: 'HEAD' }).catch(() => null); sizes.push({ u, s: r?.status, n: +(r?.headers.get('content-length') || 0), t: r?.headers.get('content-type') }); } }));
 fs.writeFileSync(OUT + '/assets.json', JSON.stringify(sizes.sort((a, b) => a.u < b.u ? -1 : 1), null, 0));
 console.log('assets', sizes.length, 'MB', sizes.reduce((a, x) => a + x.n, 0) / 1e6, 'bad', sizes.filter(x => x.s !== 200).length);
+// Never commit credentials that the old page builder leaves in its page source.
+const secret = /\b[sp]k\.eyJ[\w-]+\.[\w-]+|\bAIza[\w-]{30,}|\beyJ[\w-]{15,}\.[\w-]{15,}\.[\w-]{10,}|\bsk_(?:live|test)_\w+|\bgh[pousr]_\w{30,}|\bAKIA[A-Z0-9]{16}\b/g;
+let cut = 0;
+for (const f of fs.readdirSync(OUT)) if (/\.(html|css|json)$/.test(f)) { const t = fs.readFileSync(`${OUT}/${f}`, 'utf8'), n = t.replace(secret, () => (cut++, 'REDACTED')); if (n !== t) fs.writeFileSync(`${OUT}/${f}`, n); }
+console.log('redacted', cut);
