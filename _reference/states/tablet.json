@@ -1,0 +1,60 @@
+{
+ "drawer": [
+  "DIV | hamburger-drawer layout-drawer layout-drawer_animate | 0,0,328,1180 | fixed | rgb(255, 255, 255) | rgb(0, 0, 0) | 14px | 0px solid rgb(51, 51, 51) | transform 0.3s linear | 1 | MSU BLACK ALUMNI \n \n \n \n   MSU",
+  "DIV | u_1079431654 dmRespRow | 0,0,328,0 | relative | rgba(0, 0, 0, 0) | rgb(0, 0, 0) | 14px | 0px solid rgb(51, 51, 51) | all | 1 | ",
+  "DIV | dmRespColsWrapper | 0,0,328,0 | relative | rgba(0, 0, 0, 0) | rgb(0, 0, 0) | 14px | 0px solid rgb(51, 51, 51) | all | 1 | ",
+  "DIV | u_1498130571 dmRespCol small-12 medium-12 large-12 empty-column | 0,0,328,0 | relative | rgba(0, 0, 0, 0) | rgb(0, 0, 0) | 14px | 0px solid rgb(51, 51, 51) | all | 1 | ",
+  "DIV | u_1133476638 dmRespRow middleDrawerRow | 0,0,328,903 | relative | rgba(0, 0, 0, 0) | rgb(0, 0, 0) | 14px | 0px solid rgb(51, 51, 51) | all | 1 | MSU BLACK ALUMNI \n \n \n \n   MSU",
+  "DIV | dmRespColsWrapper | 40,30,248,466 | relative | rgba(0, 0, 0, 0) | rgb(0, 0, 0) | 14px | 0px solid rgb(51, 51, 51) | all | 1 | MSU BLACK ALUMNI \n \n \n \n   MSU",
+  "DIV | dmRespCol small-12 u_1155910951 medium-12 large-12 | 40,30,248,466 | relative | rgba(0, 0, 0, 0) | rgb(0, 0, 0) | 14px | 0px solid rgb(51, 51, 51) | all | 1 | MSU BLACK ALUMNI \n \n \n \n   MSU",
+  "DIV | u_1302462120 imageWidget align-center | 40,97,248,165 | relative | rgba(0, 0, 0, 0) | rgb(0, 0, 0) | 14px | 0px solid rgb(51, 51, 51) | all | 1 | ",
+  "A |  | 40,97,248,16 | static | rgba(0, 0, 0, 0) | rgb(70, 57, 57) | 14px | 0px solid rgb(51, 51, 51) | all | 1 | ",
+  "IMG |  | 40,97,248,165 | static | rgba(0, 0, 0, 0) | rgb(70, 57, 57) | 14px | 0px none rgb(70, 57, 57) | all | 1 | ",
+  "NAV | u_1578927768 effect-text-color main-navigation unifiednav dmLinksMenu | 40,272,248,224 | static | rgba(0, 0, 0, 0) | rgb(0, 0, 0) | 14px | 0px solid rgb(51, 51, 51) | all | 1 | MSU BLACK ALUMNI \n \n \n \n   MSU",
+  "UL | unifiednav__container unav-top   | 55,284,218,200 | static | rgba(0, 0, 0, 0) | rgb(0, 0, 0) | 16px | 0px solid rgb(51, 51, 51) | all | 1 | MSU BLACK ALUMNI \n \n \n \n   MSU",
+  "LI | unifiednav__item-wrap | 55,284,218,50 | relative | rgba(0, 0, 0, 0) | rgb(0, 0, 0) | 16px | 0px solid rgb(51, 51, 51) | all | 1 | MSU BLACK ALUMNI",
+  "A | unifiednav__item unav-item unav-top-item dmNavItemSelected | 55,284,218,49 | relative | rgba(0, 0, 0, 0) | rgb(39, 42, 47) | 16px | 0px solid rgb(51, 51, 51) | color 0.2s ease-out | 1 | MSU BLACK ALUMNI",
+  "SPAN | nav-item-text  | 55,299,168,19 | static | rgba(0, 0, 0, 0) | rgb(39, 42, 47) | 16px | 0px solid rgb(51, 51, 51) | all | 1 | MSU BLACK ALUMNI",
+  "LI | unifiednav__item-wrap | 55,334,218,50 | relative | rgba(0, 0, 0, 0) | rgb(0, 0, 0) | 16px | 0px solid rgb(51, 51, 51) | all | 1 | MSU BAW 2026",
+  "A | unifiednav__item unav-item unav-top-item | 55,334,218,49 | relative | rgba(0, 0, 0, 0) | rgb(39, 42, 47) | 16px | 0px solid rgb(51, 51, 51) | color 0.2s ease-out | 1 | MSU BAW 2026",
+  "SPAN | nav-item-text  | 55,349,124,19 | static | rgba(0, 0, 0, 0) | rgb(39, 42, 47) | 16px | 0px solid rgb(51, 51, 51) | all | 1 | MSU BAW 2026",
+  "LI | unifiednav__item-wrap | 55,384,218,50 | relative | rgba(0, 0, 0, 0) | rgb(0, 0, 0) | 16px | 0px solid rgb(51, 51, 51) | all | 1 | MSU BAW 2024",
+  "A | unifiednav__item unav-item unav-top-item | 55,384,218,49 | relative | rgba(0, 0, 0, 0) | rgb(39, 42, 47) | 16px | 0px solid rgb(51, 51, 51) | color 0.2s ease-out | 1 | MSU BAW 2024",
+  "SPAN | nav-item-text  | 55,399,124,19 | static | rgba(0, 0, 0, 0) | rgb(39, 42, 47) | 16px | 0px solid rgb(51, 51, 51) | all | 1 | MSU BAW 2024",
+  "LI | unifiednav__item-wrap | 55,434,218,50 | relative | rgba(0, 0, 0, 0) | rgb(0, 0, 0) | 16px | 0px solid rgb(51, 51, 51) | all | 1 | MSU BAW 2024",
+  "A | unifiednav__item unav-item unav-top-item | 55,434,218,49 | relative | rgba(0, 0, 0, 0) | rgb(39, 42, 47) | 16px | 0px solid rgb(51, 51, 51) | color 0.2s ease-out | 1 | MSU BAW 2024",
+  "SPAN | nav-item-text  | 55,449,124,19 | static | rgba(0, 0, 0, 0) | rgb(39, 42, 47) | 16px | 0px solid rgb(51, 51, 51) | all | 1 | MSU BAW 2024",
+  "DIV | dmRespRow u_1604639414 | 0,903,328,277 | relative | rgba(0, 0, 0, 0) | rgb(0, 0, 0) | 14px | 0px solid rgb(51, 51, 51) | all | 1 | CONTACT ME",
+  "DIV | dmRespColsWrapper | 40,1003,248,77 | relative | rgba(0, 0, 0, 0) | rgb(0, 0, 0) | 14px | 0px solid rgb(51, 51, 51) | all | 1 | CONTACT ME",
+  "DIV | u_1025523870 dmRespCol small-12 medium-12 large-12 | 40,1003,248,77 | relative | rgba(0, 0, 0, 0) | rgb(0, 0, 0) | 14px | 0px solid rgb(51, 51, 51) | all | 1 | CONTACT ME",
+  "A | u_1482088064 align-center dmButtonLink dmWidget dmWwr default dmOnlyBu | 40,1020,245,50 | relative | rgba(0, 0, 0, 0) | rgb(70, 57, 57) | 14px | 2px solid rgb(0, 0, 0) | background-color 0.2s, border-color 0.2s | 1 | CONTACT ME",
+  "SPAN | text | 113,1022,97,50 | static | rgba(0, 0, 0, 0) | rgb(42, 43, 60) | 15px | 0px solid rgb(51, 51, 51) | color 0.2s | 1 | CONTACT ME"
+ ],
+ "burger": [
+  "BUTTON | showOnMedium layout-drawer-hamburger | 18,14,52,52 | fixed | rgba(0, 0, 0, 0) | rgb(0, 0, 0) | 14px | 0px none rgb(0, 0, 0) | color 0.3s ease-in, background-color 0.3s ease-in | 1 | ",
+  "SPAN | hamburger__slice | 33,28,23,23 | static | rgba(0, 0, 0, 0) | rgb(0, 0, 0) | 14px | 1px solid rgb(0, 0, 0) | transform 0.3s ease-out, opacity 0.4s ease-out | 1 | ",
+  "SPAN | hamburger__slice | 29,39,30,2 | static | rgba(0, 0, 0, 0) | rgb(0, 0, 0) | 14px | 1px solid rgb(0, 0, 0) | transform 0.3s ease-out, opacity 0.4s ease-out | 0 | ",
+  "SPAN | hamburger__slice | 33,28,23,23 | static | rgba(0, 0, 0, 0) | rgb(0, 0, 0) | 14px | 1px solid rgb(0, 0, 0) | transform 0.3s ease-out, opacity 0.4s ease-out | 1 | "
+ ],
+ "header": [
+  "DIV | showOnMedium hamburger-header-container p_hfcontainer | 0,0,820,79 | fixed | rgba(0, 0, 0, 0) | rgb(0, 0, 0) | 14px | 0px solid rgb(51, 51, 51) | all | 1 | ",
+  "DIV | hamburger-header p_hfcontainer | 0,0,820,79 | static | rgb(255, 255, 255) | rgb(0, 0, 0) | 14px | 0px solid rgb(51, 51, 51) | all | 1 | ",
+  "DIV | u_1446149970 dmRespRow | 0,0,820,79 | relative | rgba(0, 0, 0, 0) | rgb(0, 0, 0) | 14px | 0px solid rgb(51, 51, 51) | all | 1 | ",
+  "DIV | dmRespColsWrapper | 60,15,720,49 | relative | rgba(0, 0, 0, 0) | rgb(0, 0, 0) | 14px | 0px solid rgb(51, 51, 51) | all | 1 | ",
+  "DIV | u_1984507532 dmRespCol small-12 large-6 medium-6 | 60,15,360,49 | relative | rgba(0, 0, 0, 0) | rgb(0, 0, 0) | 14px | 0px solid rgb(51, 51, 51) | all | 1 | ",
+  "DIV | u_1741809433 imageWidget align-center | 75,15,74,49 | relative | rgba(0, 0, 0, 0) | rgb(0, 0, 0) | 14px | 0px solid rgb(51, 51, 51) | all | 1 | ",
+  "A |  | 75,15,74,16 | static | rgba(0, 0, 0, 0) | rgb(70, 57, 57) | 14px | 0px solid rgb(51, 51, 51) | all | 1 | ",
+  "IMG |  | 75,15,74,49 | static | rgba(0, 0, 0, 0) | rgb(70, 57, 57) | 14px | 0px none rgb(70, 57, 57) | all | 1 | ",
+  "DIV | u_1127103412 dmRespCol small-12 large-6 medium-6 | 420,15,360,49 | relative | rgba(0, 0, 0, 0) | rgb(0, 0, 0) | 14px | 0px solid rgb(51, 51, 51) | all | 1 | ",
+  "DIV | u_1635544782 align-center text-align-center dmSocialHub gapSpacing | 435,23,345,34 | relative | rgba(0, 0, 0, 0) | rgb(0, 0, 0) | 14px | 0px solid rgb(51, 51, 51) | all | 1 | ",
+  "DIV | socialHubWrapper | 709,27,71,30 | static | rgba(0, 0, 0, 0) | rgb(0, 0, 0) | 14px | 0px solid rgb(51, 51, 51) | all | 1 | ",
+  "DIV | socialHubInnerDiv  | 709,27,71,30 | static | rgba(0, 0, 0, 0) | rgb(0, 0, 0) | 14px | 0px solid rgb(51, 51, 51) | all | 1 | ",
+  "A |  | 709,27,25,30 | static | rgba(0, 0, 0, 0) | rgb(70, 57, 57) | 14px | 0px solid rgb(51, 51, 51) | all | 1 | ",
+  "SPAN | dmSocialFacebook dm-social-icons-facebook oneIcon socialHubIcon style5 | 709,27,25,25 | static | rgba(0, 0, 0, 0) | rgb(222, 223, 225) | 16.6667px | 0px solid rgb(222, 223, 225) | all | 1 | ",
+  "A |  | 747,27,25,30 | static | rgba(0, 0, 0, 0) | rgb(70, 57, 57) | 14px | 0px solid rgb(51, 51, 51) | all | 1 | ",
+  "SPAN | dmSocialInstagram dm-social-icons-instagram oneIcon socialHubIcon styl | 747,27,25,25 | static | rgba(0, 0, 0, 0) | rgb(222, 223, 225) | 16.6667px | 0px solid rgb(222, 223, 225) | all | 1 | "
+ ],
+ "viewer": [
+  "DIV | pswp pswp--supports-fs pswp--open pswp--notouch pswp--css_animation ps | 0,0,820,1180 | fixed | rgba(0, 0, 0, 0) | rgb(0, 0, 0) | 16px | 0px solid rgb(51, 51, 51) | all | 1 | 2 / 800"
+ ]
+}
