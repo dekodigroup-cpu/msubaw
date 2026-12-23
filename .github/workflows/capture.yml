@@ -15,13 +15,13 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: |
-          mkdir -p /tmp/w && cp scripts/migrate/*.mjs /tmp/w/ && cd /tmp/w
+          mkdir -p /tmp/w && (which ffmpeg || sudo apt-get install -y ffmpeg) && cp scripts/migrate/*.mjs /tmp/w/ && cd /tmp/w
           npm init -y >/dev/null && npm i playwright@1.55.0 sharp@0.34.3
           npx playwright install --with-deps chromium
-          OUT="$GITHUB_WORKSPACE" node inventory.mjs
+          OUT="$GITHUB_WORKSPACE" node download.mjs
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add _reference
-          git diff --cached --quiet || git commit -m "Capture reference of the live site"
+          git add -A _reference public assets lib
+          git diff --cached --quiet || git commit -m "Migrate original photos, videos and artwork"
           git pull --rebase origin exact-rebuild && git push origin HEAD:exact-rebuild
